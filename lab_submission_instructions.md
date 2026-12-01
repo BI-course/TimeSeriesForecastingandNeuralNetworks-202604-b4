@@ -36,9 +36,9 @@
 
 | **Details**                                                                                        | **Comment** |
 |:---------------------------------------------------------------------------------------------------|:------------|
-| **Student ID:**                                                                                    |             |
-| **Name:**                                                                                          |             |
-| **What part of the lab did you personally contribute to,** <br>**and what did you learn from it?** |             |
+| **Student ID:**                                                                                    |  167071           |
+| **Name:**                                                                                          |    Cyrus Collins Gitonga         |
+| **What part of the lab did you personally contribute to,** <br>**and what did you learn from it?** |  I worked on the uncertainty part of the lab. I used quantile regression to estimate a 10%–90% prediction range and calculated its coverage, meaning the share of actual outcomes that fell inside the range. I compared that coverage with the 80% we expected to judge whether the model was overconfident. I learned that a forecast without an honest measure of uncertainty can mislead the client, and that the range gets much wider at longer horizons           |
 
 **Member 5**
 
