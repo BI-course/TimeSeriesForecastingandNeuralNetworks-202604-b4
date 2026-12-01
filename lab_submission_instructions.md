@@ -44,9 +44,9 @@
 
 | **Details**                                                                                        | **Comment** |
 |:---------------------------------------------------------------------------------------------------|:------------|
-| **Student ID:**                                                                                    |             |
-| **Name:**                                                                                          |             |
-| **What part of the lab did you personally contribute to,** <br>**and what did you learn from it?** |             |
+| **Student ID:**                                                                                    |  150216      |
+| **Name:**                                                                                          |Albert Oruma  |
+| **What part of the lab did you personally contribute to,** <br>**and what did you learn from it?** |  I contributed to the reporting and submission side of the lab. I prepared/checked the Power BI visualisation so that the actual closing prices, the forecast and the forecast range could be read clearly by a portfolio manager. I also helped check that the forecast CSV files had the required date, forecast, lower and upper columns and opened correctly in Power BI. I reviewed the final written verdict and the submission checklist, including that the naive forecast appeared in the results, that the download date was stated, and that the look-ahead test had been run on added features. From this I learned that a forecast is only useful if it is presented honestly and reproducibly: the client needs to see the comparison with the naive forecast, the uncertainty range, and a clear statement of what the model does and does not support           |
 
 ## Scenario
 
